@@ -1,0 +1,287 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+h1, h2 {
+    font-family: 'Oswald', sans-serif;
+    color: #080808;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+
+header {
+    background-color: #7574c2;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.sticky-nav {
+    position: sticky;
+    top: 0;
+    background-color: #333;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.sticky-nav a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.sticky-nav a:hover {
+    background-color: #007bff;
+}
+
+.sticky-nav .container {
+    display: flex;
+    justify-content: space-around;
+    padding: 0;
+}
+
+@media (max-width: 600px) {
+    .sticky-nav a {
+        padding: 10px 10px;
+        font-size: 0.9em;
+    }
+}
+
+.data-main-wrapper {
+    display: block;
+    margin: 20px 0;
+}
+
+@media (min-width: 900px) {
+    .data-main-wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        align-items: start;
+    }
+
+    .data-main-wrapper .card {
+        margin: 0;
+        height: fit-content;
+    }
+}
+
+.data-grid {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 10px; 
+    margin-top: 15px;
+}
+
+@media (min-width: 768px) {
+    .full-grid {
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 10px; 
+    }
+}
+
+.small-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 10px; 
+}
+
+.data-item {
+    background-color: #e9f0f5; 
+    padding: 10px 15px; 
+    border-left: 5px solid #007bff;
+    border-radius: 5px;
+    
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-between; 
+    align-items: center; 
+
+    min-height: 50px; 
+}
+
+.data-item span {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+    margin-top: 0; 
+}
+
+.propiedades-wrapper {
+    display: block; 
+    margin: 20px auto; 
+}
+
+.prop-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px; 
+}
+
+@media (min-width: 768px) {
+    .propiedades-wrapper {
+        display: grid;
+        grid-template-columns: 2fr 3fr; 
+        gap: 20px; 
+        align-items: start;
+    }
+    .prop-card {
+        margin-bottom: 0; 
+        height: fit-content;
+    }
+}
+
+
+.prop-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px; 
+    margin-top: 15px;
+}
+
+.prop-item {
+    padding: 10px 12px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    transition: transform 0.2s;
+    font-size: 0.95em; 
+}
+
+.prop-item:hover {
+    transform: translateX(5px);
+    background-color: #eef;
+}
+
+
+.hero {
+    text-align: center;
+}
+
+.responsive-img {
+    max-width: 40%; 
+    height: auto;
+    border-radius: 10px;
+    margin: 15px 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 600px) {
+    .responsive-img {
+        max-width: 90%; 
+    }
+}
+
+.caption {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 0;
+}
+
+
+.video-container {
+    position:relative;
+    width: 80%;
+    margin: 20px auto; 
+    padding-bottom: 56.25%; 
+    height: 0;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.video-caption {
+    text-align: center;
+    color: #666;
+}
+
+/* --- Acordeón (Usos) --- */
+.accordion-header {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    text-align: left;
+    border: none;
+    outline: none;
+    transition: background-color 0.4s;
+    font-size: 1.1em;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+.accordion-header:hover {
+    background-color: #0056b3;
+}
+
+.accordion-content {
+    padding: 0 18px;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out; 
+    border: 1px solid #ddd;
+    border-top: none;
+}
+
+.accordion-content p {
+    padding: 10px 0;
+}
+
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    margin-top: 30px;
+}
+
+footer h3 {
+    color: #f4f7f9;
+    border-bottom-color: #666;
+}
+
+footer a {
+    color: #a0c4ff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
